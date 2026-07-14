@@ -9,10 +9,11 @@
         const endOfDay = new Date()
         endOfDay.setHours(23, 59, 59, 999)
         const endAt = endOfDay.getTime()
-        const url = `https://umami.trrw.tech/api/websites/0d3ae99b-13c2-453f-8487-2f4e553b79c3/stats?startAt=1751254971548&endAt=${endAt}&unit=day&timezone=Asia%2FShanghai`
+        const url = `https://umami.trrw.tech/api/websites/4900062c-552f-4e1e-93af-f38a8d966405/stats?startAt=1751254971548&endAt=${endAt}`
 
         const headers = {
-            'authorization': 'Bearer zoF32eaXAyPS2673KpK6rH4Qv6Qw1YuubYWKLt/3D0nI6wSCDC7aWTHJNlFAlmasWv4XEWwxXLhhz79ReBu8YRmSoq2NNN5dXdewKqGXnWRqjbDhuV2zKGG7KjzbDN6cXXee7Sg/ttm4ih5lc68PaYCUOALT8P1XhKYHrxttpnw+w8Pnf8OoATbYK8B6NtSVUq6/6yjdKup9zyCjjUE+YWJmV6E+eKRiZ0wrw1WGRNtfNYe+N4PtVc4zCr8v9q73uJfBIljeGWqjuLfLTYiVYYDGC5g8A5yjUKmjlGnWkvaluuEWthueuoO5eTcgx0sO4UIHB/YGzbIvA/5RVNQ4pw2ZnQ38fHdF211pPHv4SXvIGE6zHVhiIDDnYaJy',
+            'x-umami-share-context': '1',
+            'x-umami-share-token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaGFyZUlkIjoiM2Q0MmJkNzEtMGU4My00YzRmLWIzMWEtYTliMjBmZDViMTE3Iiwic2hhcmVUeXBlIjoxLCJwYXJhbWV0ZXJzIjp7InV0bSI6ZmFsc2UsImdvYWxzIjpmYWxzZSwiZXZlbnRzIjp0cnVlLCJjb21wYXJlIjpmYWxzZSwiZnVubmVscyI6ZmFsc2UsInJldmVudWUiOmZhbHNlLCJqb3VybmV5cyI6ZmFsc2UsIm92ZXJ2aWV3Ijp0cnVlLCJyZWFsdGltZSI6ZmFsc2UsInNlc3Npb25zIjpmYWxzZSwiYnJlYWtkb3duIjpmYWxzZSwicmV0ZW50aW9uIjpmYWxzZSwiYWxsb3dGaWx0ZXIiOnRydWUsImF0dHJpYnV0aW9uIjpmYWxzZSwicGVyZm9ybWFuY2UiOmZhbHNlfSwid2Vic2l0ZUlkIjoiNDkwMDA2MmMtNTUyZi00ZTFlLTkzYWYtZjM4YThkOTY2NDA1IiwidHlwZSI6InNoYXJlIiwiaWF0IjoxNzg0MDQ1Mjk1fQ.kGHkTk7g-KUndqBhWM_p4OJONtesqe3Bv6E3KHMn5Ww',
         }
         try {
             const res = await fetch(
@@ -40,11 +41,12 @@
         const endAt = endOfDay.getTime()
 
         const headers = {
-            'authorization': 'Bearer zoF32eaXAyPS2673KpK6rH4Qv6Qw1YuubYWKLt/3D0nI6wSCDC7aWTHJNlFAlmasWv4XEWwxXLhhz79ReBu8YRmSoq2NNN5dXdewKqGXnWRqjbDhuV2zKGG7KjzbDN6cXXee7Sg/ttm4ih5lc68PaYCUOALT8P1XhKYHrxttpnw+w8Pnf8OoATbYK8B6NtSVUq6/6yjdKup9zyCjjUE+YWJmV6E+eKRiZ0wrw1WGRNtfNYe+N4PtVc4zCr8v9q73uJfBIljeGWqjuLfLTYiVYYDGC5g8A5yjUKmjlGnWkvaluuEWthueuoO5eTcgx0sO4UIHB/YGzbIvA/5RVNQ4pw2ZnQ38fHdF211pPHv4SXvIGE6zHVhiIDDnYaJy',
+          'x-umami-share-context': '1',
+          'x-umami-share-token': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaGFyZUlkIjoiM2Q0MmJkNzEtMGU4My00YzRmLWIzMWEtYTliMjBmZDViMTE3Iiwic2hhcmVUeXBlIjoxLCJwYXJhbWV0ZXJzIjp7InV0bSI6ZmFsc2UsImdvYWxzIjpmYWxzZSwiZXZlbnRzIjp0cnVlLCJjb21wYXJlIjpmYWxzZSwiZnVubmVscyI6ZmFsc2UsInJldmVudWUiOmZhbHNlLCJqb3VybmV5cyI6ZmFsc2UsIm92ZXJ2aWV3Ijp0cnVlLCJyZWFsdGltZSI6ZmFsc2UsInNlc3Npb25zIjpmYWxzZSwiYnJlYWtkb3duIjpmYWxzZSwicmV0ZW50aW9uIjpmYWxzZSwiYWxsb3dGaWx0ZXIiOnRydWUsImF0dHJpYnV0aW9uIjpmYWxzZSwicGVyZm9ybWFuY2UiOmZhbHNlfSwid2Vic2l0ZUlkIjoiNDkwMDA2MmMtNTUyZi00ZTFlLTkzYWYtZjM4YThkOTY2NDA1IiwidHlwZSI6InNoYXJlIiwiaWF0IjoxNzg0MDQ1Mjk1fQ.kGHkTk7g-KUndqBhWM_p4OJONtesqe3Bv6E3KHMn5Ww',
         }
         for (const el of els) {
             const search = el.dataset.path || '/'
-            const url = `https://umami.trrw.tech/api/websites/0d3ae99b-13c2-453f-8487-2f4e553b79c3/metrics/expanded?startAt=1751254971548&endAt=${endAt}&unit=day&timezone=Asia%2FShanghai&search=${search}&type=path`
+            const url = `https://umami.trrw.tech/api/websites/4900062c-552f-4e1e-93af-f38a8d966405/metrics/expanded?startAt=1751254971548&endAt=${endAt}&search=${search}&type=path`
             let pageviews = 0
             try {
                 const res = await fetch(
