@@ -18,9 +18,9 @@ icon = "link"
 > 
 > 简介：Spending a lifetime to taste the love and pain
 > 
-> 地址：https://www.trrw.tech/
+> 地址：https://blog.trrw.cn/
 > 
-> 头像：https://www.trrw.tech/favicon.webp
+> 头像：https://blog.trrw.cn/favicon.webp
 
 <style>
 .right-sidebar.sticky {

@@ -5,14 +5,14 @@
             {
                 "title": "Trrrrw's Blog",
                 "description": "Spending a lifetime to taste the love and pain",
-                "website": "https://www.trrw.tech/",
-                "image": "https://www.trrw.tech/favicon.webp"
+                "website": "https://blog.trrw.cn/",
+                "image": "https://blog.trrw.cn/favicon.webp"
             },
             {
                 "title": "影像档案架",
                 "description": "整合原神、崩铁、绝区零的官网视频",
-                "website": "https://hoyo-video.trrw.tech/",
-                "image": "https://hoyo-video.trrw.tech/icons/pwa@1024.png"
+                "website": "https://video.trrw.cn/",
+                "image": "https://video.trrw.cn/icons/pwa@1024.png"
             },
             {
                 "title": "游戏日历订阅",
@@ -23,8 +23,8 @@
             {
                 "title": "UserScript",
                 "description": "Trrrrw/UserScript",
-                "website": "https://script.trrw.tech/",
-                "image": "tampermonkey.svg"
+                "website": "https://script.trrw.cn/",
+                "image": "https://script.trrw.cn/favicon.svg"
             }
         ]
     },
@@ -48,12 +48,6 @@
                 "description": "猫与茶与代码与你：一位 编程 / 设计 / ACGN 爱好者的博客。",
                 "website": "https://blog.reincarnatey.net/",
                 "image": "https://npm.elemecdn.com/@mitr-yuzr/vno-dmego-yuzr@latest/assets/img/headimg.png"
-            },
-            {
-                "title": "满仓的博客",
-                "description": "满仓的博客",
-                "website": "https://www.mancang.space/",
-                "image": "https://www.mancang.space/img/avatar_hu_f509edb42ecc0ebd.png"
             },
             {
                 "title": "HinarHere",

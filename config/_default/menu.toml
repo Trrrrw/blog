@@ -37,7 +37,7 @@ icon = "brand-x"
 [[social]]
 identifier = "email"
 name = "Email"
-url = "mailto:wzhhenry@qq.com"
+url = "mailto:contact@trrw.cn"
 weight = 4
 
 [social.params]

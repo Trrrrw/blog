@@ -7,13 +7,11 @@ favicon = "/favicon.webp"
 [footer]
 since = 2022
 customText = """
-<a href="http://beian.miit.gov.cn/" target="_blank">皖ICP备2025089713号</a>
+<a href="http://beian.miit.gov.cn/" target="_blank">皖ICP备2025089713号-2</a>
  | 
 <a href="https://icp.gov.moe/?keyword=20230421" target="_blank">萌ICP备20230421号</a>
 <br>
-<img src="/备案图标.png" width="12"/> <a href="https://beian.mps.gov.cn/#/query/webSearch?code=34162102003417" rel="noreferrer" target="_blank">皖公网安备34162102003417号</a>
-<br>
-<span id="visit-info"></span>
+<img src="/备案图标.png" width="12"/> <a href="https://beian.mps.gov.cn/#/query/webSearch?code=34162102003417" rel="noreferrer" target="_blank">皖公网安备34162102003439号</a>
 """
 
 [dateFormat]
@@ -116,7 +114,7 @@ clientSecret = ""
 autoCreateIssue = false
 
 [comments.waline]
-serverURL = "waline.trrw.tech"
+serverURL = "waline.trrw.cn"
 lang = "zh-CN"
 visitor = ""
 avatar = "img/Akkarin.jpg"
